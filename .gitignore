@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+artifacts/*
+!artifacts/README.md
+outputs/
+*.zip
+*.wav
+*.npy
+*.csv
+.env
